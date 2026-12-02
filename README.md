@@ -2,7 +2,7 @@
 ssnddsgnrkkkkkkkkkkk=7mkkkkkkkkkGedonism   ssnddsgnr@localhost
 kkkkRebelkm56..2..........''4kChyngalgan   -----------------------------------------------------------------------------
 kkkErkekkb'....[-.......-.....-8kNeovimk   OS: .......... Linux / WSL2 (Ubuntu / Arch)
-kkkkkm''.....'b...............-,,,mmkkkk   Uptime: ...... 27 yrs, 03 mos, 07 days
+kkkkkm''.....'b...............-,,,mmkkkk   Uptime: ...... 27 yrs, 03 mos, 08 days
 kkkb,...,,,.........,......'...7k8Yurtak   Host: ........ Brain Cells Ltd. (Coffee Powered)
 kkk75'2'..,mkkkTundukkkkmm,....-,,,.mkkk   Shell: ....... Zsh + Tmux
 kb,,.aw'.seckachkkStalkerkk-k.1..jk73kkk   Editor: ...... NeoVim (What is a mouse?)
@@ -24,14 +24,14 @@ kPlovek...'.........,mkManaskk..'km5kkkk
 ....,kmb..kArykk,Financekk=2mm1b........   Focus: ....... on my goals 🛸
 ========================================================================================================================
 1. Live GitHub Metrics -------------------------------------------------------------------------------------------------
-   - Public Repositories: 7                Pull Requests: ..... 1                Total Commits: .... 70
+   - Public Repositories: 8                Pull Requests: ..... 1                Total Commits: .... 71
    - Account Followers: . 0                Total Stars: ....... 0                Active Project: ... DataCopter
 2. Top Languages (Code Volume) -----------------------------------------------------------------------------------------
-   - Rust         [███████████████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  56.1%
-   - HTML         [████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  28.7%
-   - Python       [██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   8.0%
-   - JavaScript   [███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   4.8%
-   - CSS          [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   1.8%
+   - HTML         [██████████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  48.4%
+   - Rust         [████████████████████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]  40.6%
+   - Python       [████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   5.8%
+   - JavaScript   [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   3.5%
+   - CSS          [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]   1.3%
 ========================================================================================================================
    BTC:   <a href="https://mempool.space/address/bc1qu4edhpk0wsdzh90aa6f488sr2ylr0rfrn37gt6">bc1qu4edhpk0wsdzh90aa6f488sr2ylr0rfrn37gt6</a>                                                (Trust Wallet)
    ETH:   <a href="https://etherscan.io/address/0x5B17758d7Eb8e14119f5Bdf6c2bBD4de786c5d08">0x5B17758d7Eb8e14119f5Bdf6c2bBD4de786c5d08</a>                                                (Trust Wallet)
